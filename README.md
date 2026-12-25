@@ -4,7 +4,7 @@
 This Tableau dashboard analyzes Superstore USA sales data to understand sales performance, profit margin, returns, category performance, and regional trends.
 
 ## Dashboard Preview
-![Superstore Dashboard](Dashboard.png)
+![Superstore Dashboard](Dashboard.jpeg)
 
 ## Tools Used
 - Tableau Desktop
